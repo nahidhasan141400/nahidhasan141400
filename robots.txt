@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://nahidhasan141400.github.io/nahidhasan141400/sitemap.xml
+
+# Crawl-delay
+Crawl-delay: 1

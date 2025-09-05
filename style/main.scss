@@ -32,6 +32,11 @@ body {
 .lazy-load-cover {
   background: $cg;
 }
+
+.remove_underline {
+  text-decoration: none;
+}
+
 header {
   width: 100%;
   min-height: 100vh;
@@ -380,6 +385,12 @@ header {
           position: relative;
           h1 {
             font-size: 1.9rem;
+            a {
+              text-decoration: none;
+              &:hover {
+                text-decoration: none;
+              }
+            }
           }
           p {
             color: rgba(255, 255, 255, 0.552);
